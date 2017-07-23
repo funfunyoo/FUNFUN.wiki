@@ -12,7 +12,7 @@
 
 `$ git config --global user.email "Your e-mail"`
 
-`$ git clone https://github.com/funfunyoo/DK-AVR_RTOS.git`
+`$ git clone https://github.com/funfunyoo/FUNFUN.git`
 
 ***
 
